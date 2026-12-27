@@ -7,12 +7,14 @@ on:
       - 'manifests/**'
       - 'README.md'
 
+permissions:
+  contents: read
 jobs:
   notarize-state:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Sovereign Source
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
 
       - name: Validate CRA Signature
         run: |
